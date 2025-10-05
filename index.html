@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="th.jpg" type="image/x-icon">
+  <title>BMIET Header</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"> <!-- External CSS -->
+  
+   <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+<body>
+
+  <!-- Top News Bar with Scrolling Ticker -->
+  <div class="news-bar">
+    <div class="news-ticker">📢 CBSE 12th Results is Out! | Admission Open 2025 | Campus Tour Available</div>
+    <div>
+      <a href="#">Google 360° View</a> | 
+      <a href="#">Admission Process</a> | 
+      <a href="#">Facebook</a> | 
+      <a href="#">LinkedIn</a>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+   
+  <div class="main-header d-flex justify-content-between align-items-center">
+    <div class="d-flex align-items-center">
+      <img src="th.jpg" alt="Logo">
+      <div>
+        <h4 class="mb-0">B. M. Institute of Engineering and Technology</h4>
+        <small>Approved by AICTE, New Delhi</small>
+      </div>
+    </div>
+    <div class="contact-info">
+      <div>📞 18004197701 | director@bmiet.net</div>
+      <div>🏠 Sector 10, Sonepat NCR</div>
+    </div>
+  </div>
+  
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-custom">
+    <div class="container">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#campus-life">Campus</a></li>
+          <li class="nav-item"><a class="nav-link" href="#admission">Admissions</a></li>
+          <li class="nav-item"><a class="nav-link" href="#academics">Academics</a></li>
+          <li class="nav-item"><a class="nav-link" href="#departments">Departments</a></li>
+          <li class="nav-item"><a class="nav-link" href="#extra-curricular">Extra-Curricular</a></li>
+          <li class="nav-item"><a class="nav-link" href="#placements">Placements</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          
+        </ul>
+        <button id="toggle-mode" class="toggle-btn">🌙 Dark Mode</button>
+        
+        <!-- Search Box -->
+        <form class="d-flex search-box ms-3">
+          <input type="text" placeholder="Search...">
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <section id="home">
+    <h1 style="color: #b3001b;">Welcome to B.M Institute Of Engineering & Technology </h1>
+    <p style="color: #cc6600;">Empowering students with innovation, knowledge, and excellence.</p>
+  </section>
+
+    <section id="about" style="background-color: white;">
+<h2 style="font-family: 'Arial', sans-serif; color: #004080; margin-bottom: 20px;">About Us</h2>
+  <p style="color:#006666">
+    B.M Institute of Engineering & Technology is dedicated to providing quality education
+    and nurturing future innovators.
+  </p>
+
+  <!-- Tabs -->
+  <div class="about-tabs">
+    <button class="tab-button active" data-tab="vision">Vision</button>
+    <button class="tab-button" data-tab="mission">Mission</button>
+    <button class="tab-button" data-tab="faculty">Faculty</button>
+  </div>
+
+  <!-- Tab Content -->
+  <div class="tab-content-container">
+    <div class="tab-content active" id="vision">
+      <p>
+        Our vision is to be a leading institute in technical education,
+        fostering innovation, creativity, and holistic development to prepare
+        students for global challenges and opportunities.
+      </p>
+    </div>
+
+    <div class="tab-content" id="mission">
+      <p>
+        Our mission is to provide high-quality education, encourage research
+        and innovation, develop ethical professionals, and create a supportive
+        learning environment that nurtures growth and leadership.
+      </p>
+    </div>
+
+    <div class="tab-content" id="faculty">
+      <p>
+        Our experienced faculty members are dedicated to mentoring students,
+        conducting cutting-edge research, and bridging the gap between
+        academics and industry. They guide students in achieving their personal
+        and professional goals.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<section class="section admission-overview right-top-circle">
+            <div class="container">
+                <!-- <div class="breadcrum"></div> -->
+                <div class="heading-wraper">
+                    <div class="main-head">
+                        <h1 class="text-wrap">Where ambition<br> meets opportunity</h1>
+                    </div>
+                </div>
+                <div class="about-content">
+
+                    <p>BMIET offers everything you are looking for; world class infrastructure, research-oriented faculty,<br>
+                        numerous academic opportunities, vibrant campus, dynamic environment, a lifelong verto.</p>
+                    <div>
+                        <img src="r.jpg" width="100%">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Centre of Art & Culture Section -->
+<section id="art-culture" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">🎨 Centre of Art & Culture</h2>
+    <p style="color: #0073e6;">
+      Explore the creativity and cultural diversity of our students through performances, exhibitions, and art showcases.
+    </p>
+
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <button class="btn btn-outline-primary" id="prevBtn">⏮ Prev</button>
+      <button class="btn btn-outline-primary" id="nextBtn">Next ⏭</button>
+    </div>
+
+    <!-- Gallery Container -->
+    <div class="row g-4" id="gallery">
+      <div class="col-md-4 col-sm-6">
+        <img src="sumit.jpg" alt="Dance Performance" class="img-fluid rounded shadow-sm gallery-img">
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <img src="p.jpg" alt="Music Club" class="img-fluid rounded shadow-sm gallery-img">
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <img src="s.JPG" alt="Drama Rehearsal" class="img-fluid rounded shadow-sm gallery-img">
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <img src="f.webp" alt="Painting Exhibition" class="img-fluid rounded shadow-sm gallery-img">
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Campus Life Section -->
+<section id="campus-life" style="padding: 50px; background-color: #f9fbfc;">
+  <div style="text-align: center; margin-bottom: 40px;">
+    <h2 style="font-family: 'Arial', sans-serif; color: #333;">Campus-Life</h2>
+    <p style="color: #555; font-size: 16px;">Explore our students' achievements in games, arts, and cultural events!</p>
+  </div>
+
+  <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;">
+    <!-- Activity Card 1 -->
+    <div style="background-color: white; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); width: 250px; padding: 20px; text-align: center;">
+      <img src="fo.jpg" alt="Chess" style="width: 100px; height: 100px; object-fit: cover; margin-bottom: 15px;">
+      <h3>Sports</h3>
+      <p style="color:blueviolet">The institute provides excellent indoor and outdoor sports facilities encouraging students
+          to participate in athletics, cricket, football, volleyball, and indoor games for holistic development.
+        </p>
+    </div>
+
+    <!-- Activity Card 2 -->
+    <div style="background-color: white; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); width: 250px; padding: 20px; text-align: center;">
+      <img src="h.avif" alt="Football" style="width: 100px; height: 100px; object-fit: cover; margin-bottom: 15px;">
+      <h3>Hostel Facility</h3>
+      <p style="color:blueviolet">Spacious and secure hostels for both boys and girls with Wi-Fi, study halls, and recreation areas
+          ensure a comfortable residential experience for students.</p>
+    </div>
+
+    <!-- Activity Card 3 -->
+    <div style="background-color: white; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); width: 250px; padding: 20px; text-align: center;">
+      <img src="lab.jpg" alt="Music" style="width: 100px; height: 100px; object-fit: cover; margin-bottom: 15px;">
+      <h3>Labs & Library</h3>
+      <p style="color:blueviolet">Our labs are equipped with cutting-edge technology, giving students hands-on exposure to
+            research and innovation.</p>
+    </div>
+     <!-- Activity Card 3 -->
+    <div style="background-color: white; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); width: 250px; padding: 20px; text-align: center;">
+      <img src="t.jpg" alt="Music" style="width: 100px; height: 100px; object-fit: cover; margin-bottom: 15px;">
+      <h3>Transport facility</h3>
+      <p style="color:blueviolet">A well-maintained fleet of buses connects the campus with nearby towns, ensuring safe
+          and punctual transportation for students and staff.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- Extra-Curricular Activities Section -->
+<section id="extra-curricular" style="padding: 50px; background-color: #f0f8ff;">
+  <div style="text-align: center; margin-bottom: 40px;">
+    <h2 style="font-family: 'Arial', sans-serif; color: #333;">Extra-Curricular Activities</h2>
+    <p style="color: #555; font-size: 16px;">Explore our students' achievements in games, arts, and cultural events!</p>
+  </div>
+
+  <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;">
+    <!-- Activity Card 1 -->
+    <div style="background-color: white; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); width: 250px; padding: 20px; text-align: center;">
+      <img src="ff.jpeg" alt="Chess" style="width: 100px; height: 100px; object-fit: cover; margin-bottom: 15px;">
+      <h3>Chess</h3>
+      <p>Our students have won inter-college chess tournaments multiple times.</p>
+    </div>
+
+    <!-- Activity Card 2 -->
+    <div style="background-color: white; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); width: 250px; padding: 20px; text-align: center;">
+      <img src="foo.png" alt="Football" style="width: 100px; height: 100px; object-fit: cover; margin-bottom: 15px;">
+      <h3>Football</h3>
+      <p>Participating actively in state-level football championships.</p>
+    </div>
+
+    <!-- Activity Card 3 -->
+    <div style="background-color: white; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); width: 250px; padding: 20px; text-align: center;">
+      <img src="mu.jpeg" alt="Music" style="width: 100px; height: 100px; object-fit: cover; margin-bottom: 15px;">
+      <h3>Music & Arts</h3>
+      <p>Showcasing talent in cultural fests, singing competitions, and painting exhibitions.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Admission Section -->
+<section id="admission" style="padding: 60px 20px; background-color: #e6f7ff;">
+  <div style="max-width: 900px; margin: auto; text-align: center;">
+    <h2 style="font-family: 'Arial', sans-serif; color: #004080; margin-bottom: 20px;">Admission</h2>
+    <p style="color: #333; font-size: 16px; margin-bottom: 30px;">
+      Join BMIET to kickstart your academic journey! We offer a wide range of programs designed for innovation and excellence.
+    </p>
+    
+    <!-- Call to Action Button -->
+    <a href="admission-form.html" style="
+      display: inline-block;
+      background-color: #0073e6;
+      color: white;
+      padding: 15px 30px;
+      font-size: 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+    " onmouseover="this.style.backgroundColor='#0059b3'" onmouseout="this.style.backgroundColor='#0073e6'">
+      Apply Now
+    </a>
+  </div>
+
+  <!-- Optional: Admission Highlights -->
+  <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-top: 50px;">
+    <div style="background-color: white; padding: 20px; border-radius: 15px; width: 250px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+      <h3>Undergraduate Programs</h3>
+      <p>B.Tech in various streams, with modern labs and expert faculty.</p>
+    </div>
+    <div style="background-color: white; padding: 20px; border-radius: 15px; width: 250px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+      <h3>Postgraduate Programs</h3>
+      <p>M.Tech, MBA and other programs with research & industry focus.</p>
+    </div>
+    <div style="background-color: white; padding: 20px; border-radius: 15px; width: 250px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+      <h3>Scholarships</h3>
+      <p>Merit-based and need-based scholarships for deserving students.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Academics Section -->
+<section id="academics" style="padding: 60px 20px; background-color: #fff8e6;">
+  <div style="max-width: 1000px; margin: auto; text-align: center;">
+    <h2 style="font-family: 'Arial', sans-serif; color: #cc6600; margin-bottom: 20px;">Academics</h2>
+    <p style="color: #555; font-size: 16px; margin-bottom: 40px;">
+      BMIET offers a diverse range of programs designed to foster innovation, critical thinking, and hands-on learning.
+    </p>
+
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 25px;">
+      <!-- Academic Card 1 -->
+      <div style="background-color: white; border-radius: 15px; padding: 25px; width: 280px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+        <img src="btech.jpg" alt="B.Tech" style="width: 100px; height: 100px; object-fit: cover; margin-bottom: 15px;">
+        <h3>B.Tech Programs</h3>
+        <p>Engineering courses with state-of-the-art labs and experienced faculty.</p>
+      </div>
+
+      <!-- Academic Card 2 -->
+      <div style="background-color: white; border-radius: 15px; padding: 25px; width: 280px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+        <img src="bba.jpeg" alt="M.Tech" style="width: 100px; height: 100px; object-fit: cover; margin-bottom: 15px;">
+        <h3>BBA Programs</h3>
+        <p>Advanced research-focused programs in emerging technologies.</p>
+      </div>
+
+      <!-- Academic Card 3 -->
+      <div style="background-color: white; border-radius: 15px; padding: 25px; width: 280px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+        <img src="bbca.jpg" alt="MBA" style="width: 100px; height: 100px; object-fit: cover; margin-bottom: 15px;">
+        <h3>BCA Programs</h3>
+        <p>Business and management courses with industry interaction and internships.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Departments Section -->
+<section id="departments" style="padding: 60px 20px; background-color: #f9f9f9;">
+  <div style="max-width: 1000px; margin: auto; text-align: center;">
+    <h2 style="font-family: 'Arial', sans-serif; color: #006666; margin-bottom: 20px;">Departments</h2>
+    <p style="color: #555; font-size: 16px; margin-bottom: 40px;">
+      Explore the diverse departments at BMIET offering specialized programs and research opportunities.
+    </p>
+
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 25px;">
+      <!-- Department Card 1 -->
+      <div style="background-color: white; border-radius: 15px; padding: 25px; width: 260px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+        
+        <h3>Computer Science</h3>
+        <p  style="color: #cc6600;">Focus on AI, ML, Software Development, and cutting-edge technologies.</p>
+      </div>
+
+      <!-- Department Card 2 -->
+      <div style="background-color: white; border-radius: 15px; padding: 25px; width: 260px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+ 
+        <h3>Electrical Engineering</h3>
+        <p style="color:#cc6600">Programs in power systems, electronics, and renewable energy.</p>
+      </div>
+
+      <!-- Department Card 3 -->
+      <div style="background-color: white; border-radius: 15px; padding: 25px; width: 260px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+        
+        <h3>Mechanical Engineering</h3>
+        <p style="color: #cc6600;">Learn about robotics, manufacturing, and mechanical systems.</p>
+      </div>
+
+      <!-- Department Card 4 -->
+      <div style="background-color: white; border-radius: 15px; padding: 25px; width: 260px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+        
+        <h3>BCA Department</h3>
+        <p style="color: #cc6600;">Structural design in computer application.</p>
+      </div>
+
+      <!-- Department Card 4 -->
+      <div style="background-color: white; border-radius: 15px; padding: 25px; width: 260px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+        
+        <h3>BBA Department</h3>
+        <p  style="color: #cc6600;">The department aims to equip graduates with the critical thinking, problem-solving, and leadership skills</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Placement Section -->
+<section id="placements" style="padding: 60px 20px; background-color: #f0f4f8;">
+  <div style="max-width: 1000px; margin: auto; text-align: center;">
+    <h2 style="font-family: 'Arial', sans-serif; color: #004080; margin-bottom: 20px;">Placements</h2>
+    <p style="color: #555; font-size: 16px; margin-bottom: 40px;">
+      BMIET has a strong placement record with top companies hiring our talented graduates.
+    </p>
+
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 25px;">
+      <!-- Placement Card 1 -->
+      <div style="background-color: white; border-radius: 15px; padding: 25px; width: 260px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+        
+        <h3>TCS</h3>
+        <p>Recruiting software engineers in multiple domains.</p>
+      </div>
+
+      <!-- Placement Card 2 -->
+      <div style="background-color: white; border-radius: 15px; padding: 25px; width: 260px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+        <img src="images/infosys.png" alt="Infosys" style="width: 100px; height: 100px; object-fit: contain; margin-bottom: 15px;">
+        <h3>Infosys</h3>
+        <p>Hiring students for software development and consulting roles.</p>
+      </div>
+
+      <!-- Placement Card 3 -->
+      <div style="background-color: white; border-radius: 15px; padding: 25px; width: 260px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+
+        <h3>Wipro</h3>
+        <p>Opportunities in IT services, consulting, and project management.</p>
+      </div>
+
+      <!-- Placement Card 4 -->
+      <div style="background-color: white; border-radius: 15px; padding: 25px; width: 260px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+    
+        <h3>Cognizant</h3>
+        <p>Recruiting for software, analytics, and IT consulting roles.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <section id="contact"><h2>📩 Contact</h2><p>Contact us at: director@bmiet.net | 📞 18004197701</p>
+  
+  <section id="location" style="padding:50px; text-align:center; background-color:#e0f7fa;">
+  <h2>📍 Our Location</h2>
+  <p>Visit us at Sector 10, Sonepat NCR</p>
+  
+  <!-- Leaflet Map -->
+  <div id="map" style="height:400px; width:100%; border-radius:10px;"></div>
+</section>
+  <!-- Google Maps Embed -->
+ 
+
+  </section>
+
+  <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const toggleBtn = document.getElementById('toggle-mode');
+            const body = document.body;
+
+            // Load saved theme on page load
+            const savedTheme = localStorage.getItem('theme') || 'light';
+            body.setAttribute('data-theme', savedTheme);
+            updateToggleText(savedTheme);
+
+            toggleBtn.addEventListener('click', function() {
+                const currentTheme = body.getAttribute('data-theme');
+                const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+
+                // Apply theme
+                body.setAttribute('data-theme', newTheme);
+                
+                // Save to localStorage
+                localStorage.setItem('theme', newTheme);
+                
+                // Update button text
+                updateToggleText(newTheme);
+            });
+
+            function updateToggleText(theme) {
+                toggleBtn.textContent = theme === 'light' ? '🌙 Dark Mode' : '☀️ Light Mode';
+            }
+        });
+
+
+  const gallery = document.getElementById("gallery");
+  const prevBtn = document.getElementById("prevBtn");
+  const nextBtn = document.getElementById("nextBtn");
+
+  nextBtn.addEventListener("click", () => {
+    gallery.scrollBy({ left: 300, behavior: "smooth" });
+  });
+
+  prevBtn.addEventListener("click", () => {
+    gallery.scrollBy({ left: -300, behavior: "smooth" });
+  });
+
+  const tabButtons = document.querySelectorAll(".tab-button");
+const tabContents = document.querySelectorAll(".tab-content");
+
+tabButtons.forEach(button => {
+  button.addEventListener("click", () => {
+    const tabId = button.getAttribute("data-tab");
+    tabButtons.forEach(btn => btn.classList.remove("active"));
+    tabContents.forEach(content => content.classList.remove("active"));
+    button.classList.add("active");
+    document.getElementById(tabId).classList.add("active");
+  });
+});
+    
+</script>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script>
+  const map = L.map('map').setView([28.989, 77.015], 15); // Latitude, Longitude, Zoom level
+
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '© OpenStreetMap contributors'
+  }).addTo(map);
+
+  L.marker([28.989, 77.015]).addTo(map)
+    .bindPopup('<b>B.M. Institute of Engineering and Technology</b><br>Sector 10, Sonepat NCR')
+    .openPopup();
+</script>
+
+</body>
+</html>

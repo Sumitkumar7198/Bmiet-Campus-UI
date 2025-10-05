@@ -1,0 +1,321 @@
+html {
+  scroll-behavior: smooth;
+  font-family: "Poppins", sans-serif;
+}
+
+/* 🌗 THEME VARIABLES */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #333333;
+  --card-bg: #f9f9f9;
+  --header-bg: #4a90e2;
+  --border-color: #dddddd;
+  --toggle-text: "🌙 Dark Mode";
+}
+
+[data-theme="dark"] {
+  --bg-color: #121212;
+  --text-color: #f1f1f1;
+  --card-bg: #1e1e1e;
+  --header-bg: #2c3e50;
+  --border-color: #444;
+  --toggle-text: "☀️ Light Mode";
+}
+
+/* BODY */
+body {
+  background: var(--bg-color);
+  color: var(--text-color);
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* 🔸 NEWS BAR */
+.news-bar {
+  background: linear-gradient(90deg, #ff6600 30%, #00a4e4 30%);
+  color: white;
+  font-weight: bold;
+  padding: 5px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 35px;
+  overflow: hidden;
+}
+
+.news-ticker {
+  white-space: nowrap;
+  display: inline-block;
+  padding-left: 100%;
+  animation: ticker 15s linear infinite;
+}
+@keyframes ticker {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-100%); }
+}
+
+.toggle-btn {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  color: var(--text-color);
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 600;
+}
+.toggle-btn:hover {
+  background: var(--header-bg);
+  color: #fff;
+}
+
+/* 🏫 HEADER */
+.main-header {
+  background-color: #1d3173;
+  color: white;
+  padding: 15px;
+}
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.logo-title {
+  display: flex;
+  align-items: center;
+}
+.main-header img {
+  height: 60px;
+  margin-right: 15px;
+}
+.main-header h1 {
+  margin: 0;
+}
+
+/* 🧭 NAVBAR */
+.navbar-custom {
+  background-color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+}
+.nav-menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 10px;
+}
+.nav-link {
+  color: #000;
+  text-decoration: none;
+  padding: 10px 15px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.nav-link:hover {
+  color: #1d3173;
+  transform: scale(1.05);
+}
+
+/* 🍔 MOBILE MENU */
+.menu-toggle {
+  display: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+.nav-menu.active {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: 60px;
+  left: 0;
+  background: var(--bg-color);
+  width: 100%;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+.nav-menu.active li {
+  text-align: center;
+  padding: 10px 0;
+}
+
+/* 🧩 SECTIONS */
+section {
+  padding: 100px 50px;
+  min-height: 80vh;
+  text-align: center;
+}
+#home { background: #f5f5f5 url("bmiet.jpg") 
+        
+         
+}
+#about { background: #fffffffd; }
+#admissions { background: #fff3e0; }
+#academics { background: #fce4ec; }
+#departments { background: #e8f5e9; }
+#extra { background: #ede7f6; }
+#placements { background: #fff9c4; }
+#contact { background: #ffe0b2; }
+
+/* 🦶 FOOTER */
+footer {
+  background-color: #1d3173;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+}
+
+/* 📱 RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+  .nav-menu {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+  }
+  .header-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .contact-info {
+    margin-top: 10px;
+  }
+}
+
+/* 🔹 ABOUT SECTION TABS */
+.about-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  gap: 10px;
+}
+
+.tab-button {
+  background: var(--card-bg);
+  border: 2px solid var(--border-color);
+  color: var(--text-color);
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.tab-button:hover {
+  background: var(--header-bg);
+  color: white;
+  border-color: var(--header-bg);
+  transform: scale(1.05);
+}
+
+.tab-button.active {
+  background: var(--header-bg);
+  color: white;
+  border-color: var(--header-bg);
+}
+
+.tab-content-container {
+  max-width: 800px;
+  margin: 20px auto;
+  text-align: justify;
+  background: var(--card-bg);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.tab-content {
+  display: none;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+/* Art & Culture Gallery Styling */
+#art-culture {
+  background-color: var(--section-bg);
+  color: var(--text-color);
+}
+
+.gallery-img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.gallery-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Scrollable gallery layout (optional for mobile view) */
+#gallery {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+}
+
+#gallery::-webkit-scrollbar {
+  display: none;
+}
+
+/* Dark Mode Compatibility */
+body[data-theme="dark"] #art-culture {
+  background-color: #1a1a1a;
+  color: #f5f5f5;
+}
+.about-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.tab-button {
+  background-color: #1d3173;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-weight: 500;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.tab-button:hover {
+  background-color: #304ffe;
+}
+
+.tab-button.active {
+  background-color: #ff6600;
+}
+
+.tab-content {
+  display: none;
+  text-align: center;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+/* Dark mode support */
+body[data-theme="dark"] .tab-button {
+  background-color: #333;
+  color: #fff;
+}
+body[data-theme="dark"] .tab-button.active {
+  background-color: #ff9800;
+}
